@@ -1,0 +1,8 @@
+ramsey
+*.test
+*.out
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
